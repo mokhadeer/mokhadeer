@@ -28,5 +28,3 @@
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mokhadeer&layout=compact&bg_color=0d0221&title_color=00fff9&text_color=d2c8ff&border_color=ff2a6d" />
 </p>
-### 📫 Contact
-[LinkedIn](your-link) · [Email](mailto:your-email)
