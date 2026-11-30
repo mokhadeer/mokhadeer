@@ -21,11 +21,12 @@
 ### 🔭 Currently
 - Going deeper into C and systems programming
 
-### 📊 Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mokhadeer&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mokhadeer&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="cyberpunk-player-card.png" alt="Player card" width="80%" />
 </p>
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&bg_color=0d0221&title_color=00fff9&text_color=d2c8ff&border_color=ff2a6d" />
+</p>
 ### 📫 Contact
 [LinkedIn](your-link) · [Email](mailto:your-email)
