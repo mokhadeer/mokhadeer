@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cyberpunk-banner.png" alt="Pixel cyberpunk city" width="100%" />
+  <img src="abc.png" alt="Pixel cyberpunk city" width="100%" />
 </p>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=Mohammad&fontColor=ffffff&fontSize=50" />
@@ -22,7 +22,7 @@
 - Going deeper into C and systems programming
 
 <p align="center">
-  <img src="cyberpunk-player-card.png" alt="Player card" width="80%" />
+  <img src="hij.png" alt="Player card" width="80%" />
 </p>
 
 <p align="center">
