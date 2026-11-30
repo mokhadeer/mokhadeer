@@ -1,4 +1,6 @@
-<h1 align="center">Mohammad</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=Mohammad&fontColor=ffffff&fontSize=50" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=CS+Student+%7C+42+Amman;Learning+C+%26+Unix+systems;Building+things+that+work" alt="Typing intro" />
