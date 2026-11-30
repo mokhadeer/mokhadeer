@@ -14,8 +14,6 @@
 ---
 
 ### 🔭 Currently
-- Building a digital voting system for a 42 Amman hackathon
-- Programming a sumo robot
 - Going deeper into C and systems programming
 
 ### 📊 Stats
